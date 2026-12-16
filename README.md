@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**sriishtea/sriishtea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there!  I'm Srishti Modanwal
 
-Here are some ideas to get you started:
+### 💻 BCA Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a Computer Applications student passionate about programming, web development, and exploring new technologies.
+
+###  About Me
+
+- Currently pursuing BCA
+- Interested in Full Stack Development
+- Learning by building projects
+- Improving my programming and problem-solving skills
+- Working towards becoming a skilled software developer
+
+### 🛠️ My Tech Stack
+
+- **Languages:** Java, C++, JavaScript, TypeScript
+- **Frontend:** HTML, CSS, React, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MySQL, MongoDB
+- **Tools:** Git, GitHub, VS Code
+
+### My Projects
+
+- [Portfolio](https://github.com/sriishtea/Portofolio)
+- [Todo Application](https://github.com/sriishtea/Todo)
+
+### Connect With Me
+
+- GitHub: [@sriishtea](https://github.com/sriishtea)
+
+---
+
+⭐ Thanks for visiting my profile!
