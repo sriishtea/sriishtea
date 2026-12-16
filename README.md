@@ -32,6 +32,3 @@ I'm a Computer Applications student passionate about programming, web developmen
 - LinkedIn: [Srishti Modanwal](https://www.linkedin.com/in/srishti-modanwal)
 - GitHub: [@sriishtea](https://github.com/sriishtea)
 
----
-
-⭐ Thanks for visiting my profile!
