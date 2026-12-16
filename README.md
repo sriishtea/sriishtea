@@ -28,8 +28,8 @@ I'm a Computer Applications student passionate about programming, web developmen
 - [Portfolio](https://github.com/sriishtea/Portofolio)
 - [Todo Application](https://github.com/sriishtea/Todo)
 
-### Connect With Me
-
+### Connect With Me 
+- LinkedIn: [Srishti Modanwal](https://www.linkedin.com/in/srishti-modanwal)
 - GitHub: [@sriishtea](https://github.com/sriishtea)
 
 ---
